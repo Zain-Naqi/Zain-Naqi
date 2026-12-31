@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=I+like+building+things+that+see%2C+reason+and+move.;Right+now%3A+robots+%2B+LLMs+in+a+simulated+warehouse.;Open+to+remote%2Fhybrid+roles+now+-+on-site+from+June+2027." alt="typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=I+like+building+things+that+see%2C+reason+and+move.;200%2B+LeetCode+solved+%C2%B7+NeetCode+150+complete.;Open+to+remote%2Fhybrid+roles+now+-+on-site+from+June+2027." alt="typing intro"/>
 </p>
 
 <p align="center">
